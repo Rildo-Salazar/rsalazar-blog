@@ -1,0 +1,24 @@
+baseURL = "https://rsalazar.lat/"
+languageCode = "es"
+title = "Blog de Rildo Salazar | Ingeniería Eléctrica & Telecomunicaciones"
+theme = "PaperMod"
+pagination.pagerSize = 10
+
+[params]
+  author = "Rildo Salazar"
+  description = "Publicaciones técnicas sobre electricidad y telecomunicaciones"
+  ShowReadingTime = true
+  ShowShareButtons = true
+  defaultTheme = "auto"
+  env = "production"
+  images = ["images/social-preview.png"]
+
+[params.opengraph]
+  enable = true
+
+[params.twitter_cards]
+  enable = true
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true

@@ -1,0 +1,40 @@
+baseURL = "https://rsalazar.lat/"
+languageCode = "es"
+title = "Rildo Salazar Blog"
+theme = "PaperMod"
+enableRobotsTXT = true
+defaultContentLanguage = "es"
+defaultContentLanguageInSubdir = false
+
+[author]
+  name = "Rildo Salazar"
+  homepage = "https://rsalazar.lat"
+
+[params]
+  env = "production"
+  title = "Rildo Salazar Blog"
+  description = "Publicaciones técnicas, dashboards y análisis estratégico para el sector eléctrico"
+  keywords = ["electricidad", "dashboard", "branding técnico", "Hugo", "PaperMod", "Rildo Salazar"]
+  images = ["images/social-preview.png"]  # Asegúrate de que esta imagen exista
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  comments = false
+
+[params.social]
+  twitter = "rildosalazar"
+  linkedin = "rildo-salazar"
+  github = "rildosalazar"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[markup]
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 4
+  [markup.highlight]
+    noClasses = false
